@@ -1,0 +1,17 @@
+{
+  "stata_exe": "C:/Program Files/Stata17/StataMP-64.exe",
+  "stata_cli_mcp_path": "./scripts/stata_cli_mcp.py",
+  "default_output_dir": "./output/",
+  "default_log_dir": "./logs/",
+  "default_temp_dir": "./temp/",
+  "default_panel_id": "code",
+  "default_time_id": "year",
+  "default_cluster": "code",
+  "default_fe": ["year", "Sicda"],
+  "session_idle_timeout": 3600,
+  "command_timeout": 120,
+  "file_timeout": 300,
+  "templates_dir": null,
+  "last_session_pid": null,
+  "version": "1.0.0"
+}

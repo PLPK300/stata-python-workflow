@@ -1,0 +1,19 @@
+{
+  "project_name": "my_project",
+  "data_path": "./data/main.dta",
+  "y": null,
+  "x": null,
+  "controls": [],
+  "panel_id": "code",
+  "time_id": "year",
+  "cluster": "code",
+  "fixed_effects": ["year"],
+  "output_dir": "./output/",
+  "log_dir": "./logs/",
+  "design_type": "panel",
+  "exclude_st": true,
+  "exclude_financial": true,
+  "winsor_pct": [1, 99],
+  "custom_templates": [],
+  "notes": ""
+}
